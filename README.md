@@ -19,3 +19,15 @@ python programs/program_1.py
 [View full-size output](outputs/program_1.png)
 
 <img src="outputs/program_1.png" alt="Output from running program_1.py in a terminal" width="340">
+
+### Program 4: Implement vacuum cleaner agent.
+
+[Python source](programs/program_4.py)
+
+```bash
+python programs/program_4.py
+```
+
+[View full-size output](outputs/program_4.png)
+
+![Output from running program_4.py in a terminal](outputs/program_4.png)
