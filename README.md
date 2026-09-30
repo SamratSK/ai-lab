@@ -20,6 +20,18 @@ python programs/program_1.py
 
 <img src="outputs/program_1.png" alt="Output from running program_1.py in a terminal" width="340">
 
+### Program 3: Implement Iterative deepening search algorithm.
+
+[Python source](programs/program_3.py)
+
+```bash
+python programs/program_3.py
+```
+
+[View full-size output](outputs/program_3.png)
+
+![Output from running program_3.py in a terminal](outputs/program_3.png)
+
 ### Program 4: Implement vacuum cleaner agent.
 
 [Python source](programs/program_4.py)
