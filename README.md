@@ -20,6 +20,18 @@ python programs/program_1.py
 
 <img src="outputs/program_1.png" alt="Output from running program_1.py in a terminal" width="340">
 
+### Program 2: Solve 8 puzzle problems.
+
+[Python source](programs/program_2.py)
+
+```bash
+python programs/program_2.py
+```
+
+[View full-size output](outputs/program_2.png)
+
+![Output from running program_2.py in a terminal](outputs/program_2.png)
+
 ### Program 3: Implement Iterative deepening search algorithm.
 
 [Python source](programs/program_3.py)
