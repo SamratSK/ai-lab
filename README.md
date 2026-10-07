@@ -55,3 +55,15 @@ python programs/program_4.py
 [View full-size output](outputs/program_4.png)
 
 ![Output from running program_4.py in a terminal](outputs/program_4.png)
+
+### Program 5A: Implement A* search algorithm.
+
+[Python source](programs/program_5a.py)
+
+```bash
+python programs/program_5a.py
+```
+
+[View full-size output](outputs/program_5a.png)
+
+![Output from running program_5a.py in a terminal](outputs/program_5a.png)
