@@ -79,3 +79,15 @@ python programs/program_5b.py
 [View full-size output](outputs/program_5b.png)
 
 ![Output from running program_5b.py in a terminal](outputs/program_5b.png)
+
+### Program 7: Create a knowledge base using prepositional logic and show that the given query entails the knowledge base or not.
+
+[Python source](programs/program_7.py)
+
+```bash
+python programs/program_7.py
+```
+
+[View full-size output](outputs/program_7.png)
+
+![Output from running program_7.py in a terminal](outputs/program_7.png)
