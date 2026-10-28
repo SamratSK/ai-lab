@@ -67,3 +67,15 @@ python programs/program_5a.py
 [View full-size output](outputs/program_5a.png)
 
 ![Output from running program_5a.py in a terminal](outputs/program_5a.png)
+
+### Program 5B: Implement Hill Climbing Algorithm.
+
+[Python source](programs/program_5b.py)
+
+```bash
+python programs/program_5b.py
+```
+
+[View full-size output](outputs/program_5b.png)
+
+![Output from running program_5b.py in a terminal](outputs/program_5b.png)
