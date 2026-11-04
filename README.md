@@ -91,3 +91,15 @@ python programs/program_7.py
 [View full-size output](outputs/program_7.png)
 
 ![Output from running program_7.py in a terminal](outputs/program_7.png)
+
+### Program 9: Implement unification in first order logic.
+
+[Python source](programs/program_9.py)
+
+```bash
+python programs/program_9.py
+```
+
+[View full-size output](outputs/program_9.png)
+
+![Output from running program_9.py in a terminal](outputs/program_9.png)
