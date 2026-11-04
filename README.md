@@ -103,3 +103,15 @@ python programs/program_9.py
 [View full-size output](outputs/program_9.png)
 
 ![Output from running program_9.py in a terminal](outputs/program_9.png)
+
+### Program 11: Create a knowledge base consisting of first order logic statements and prove the given query using forward reasoning.
+
+[Python source](programs/program_11.py)
+
+```bash
+python programs/program_11.py
+```
+
+[View full-size output](outputs/program_11.png)
+
+![Output from running program_11.py in a terminal](outputs/program_11.png)
