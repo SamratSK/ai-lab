@@ -92,6 +92,18 @@ python programs/program_7.py
 
 ![Output from running program_7.py in a terminal](outputs/program_7.png)
 
+### Program 8: Create a knowledge base using prepositional logic and prove the given query using resolution.
+
+[Python source](programs/program_8.py)
+
+```bash
+python programs/program_8.py
+```
+
+[View full-size output](outputs/program_8.png)
+
+![Output from running program_8.py in a terminal](outputs/program_8.png)
+
 ### Program 9: Implement unification in first order logic.
 
 [Python source](programs/program_9.py)
