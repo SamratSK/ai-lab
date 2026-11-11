@@ -116,6 +116,18 @@ python programs/program_9.py
 
 ![Output from running program_9.py in a terminal](outputs/program_9.png)
 
+### Program 10: Convert a given first order logic statement into Conjunctive Normal Form (CNF).
+
+[Python source](programs/program_10.py)
+
+```bash
+python programs/program_10.py
+```
+
+[View full-size output](outputs/program_10.png)
+
+![Output from running program_10.py in a terminal](outputs/program_10.png)
+
 ### Program 11: Create a knowledge base consisting of first order logic statements and prove the given query using forward reasoning.
 
 [Python source](programs/program_11.py)
