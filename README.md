@@ -139,3 +139,15 @@ python programs/program_11.py
 [View full-size output](outputs/program_11.png)
 
 ![Output from running program_11.py in a terminal](outputs/program_11.png)
+
+### Program 12: Implement Alpha-Beta Pruning.
+
+[Python source](programs/program_12.py)
+
+```bash
+python programs/program_12.py
+```
+
+[View full-size output](outputs/program_12.png)
+
+![Output from running program_12.py in a terminal](outputs/program_12.png)
