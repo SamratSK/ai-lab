@@ -80,6 +80,18 @@ python programs/program_5b.py
 
 ![Output from running program_5b.py in a terminal](outputs/program_5b.png)
 
+### Program 6: Write a program to implement Simulated Annealing Algorithm
+
+[Python source](programs/program_6.py)
+
+```bash
+python programs/program_6.py
+```
+
+[View full-size output](outputs/program_6.png)
+
+![Output from running program_6.py in a terminal](outputs/program_6.png)
+
 ### Program 7: Create a knowledge base using prepositional logic and show that the given query entails the knowledge base or not.
 
 [Python source](programs/program_7.py)
